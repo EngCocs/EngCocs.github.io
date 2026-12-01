@@ -2,8 +2,7 @@
   'use strict';
 
   var EMAIL = 'engel200221@gmail.com';
-  var ENDPOINT = 'https://api.web3forms.com/submit';
-  var WEB3FORMS_KEY = '44510d9c-3c1e-4e36-8658-f129ee896791';
+  var ENDPOINT = 'https://late-truth-773b.engel200221.workers.dev';
 
   /* ---------- Navbar: clase de scroll ---------- */
   var header = document.getElementById('site-header');
@@ -110,7 +109,7 @@
     if (e.key === 'Escape') { closeBox(); setMenu(false); }
   });
 
-  /* ---------- Formulario → Web3Forms (AJAX) ---------- */
+  /* ---------- Formulario → Cloudflare Workers (AJAX) ---------- */
   var form = document.getElementById('contact-form');
   var botcheckEl = document.getElementById('contact-botcheck');
   var statusEl = document.getElementById('contact-status');
@@ -159,13 +158,11 @@
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
-        access_key: WEB3FORMS_KEY,
-        from_name: 'Portafolio Web',
         name: values.name,
         email: values.email,
         subject: values.subject,
         message: values.message,
-        botcheck: botcheckEl && botcheckEl.checked ? 'true' : ''
+        botcheck: Boolean(botcheckEl && botcheckEl.checked)
       })
     })
       .then(function (res) {
@@ -181,7 +178,7 @@
         form.reset();
       })
       .catch(function (err) {
-        console.error('Error al enviar formulario (Web3Forms):', err);
+        console.error('Error al enviar formulario:', err);
         if (window.location.protocol === 'file:') {
           setStatus('error', 'No se pudo enviar: el envío puede fallar abriendo el archivo local (file://). Publica el sitio en GitHub Pages o escríbeme a ' + EMAIL + '.');
         } else {
