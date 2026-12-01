@@ -2,7 +2,8 @@
   'use strict';
 
   var EMAIL = 'engel200221@gmail.com';
-  var ENDPOINT = 'https://formsubmit.co/ajax/' + EMAIL;
+  var ENDPOINT = 'https://api.web3forms.com/submit';
+  var WEB3FORMS_KEY = '44510d9c-3c1e-4e36-8658-f129ee896791';
 
   /* ---------- Navbar: clase de scroll ---------- */
   var header = document.getElementById('site-header');
@@ -109,8 +110,9 @@
     if (e.key === 'Escape') { closeBox(); setMenu(false); }
   });
 
-  /* ---------- Formulario → FormSubmit (AJAX) ---------- */
+  /* ---------- Formulario → Web3Forms (AJAX) ---------- */
   var form = document.getElementById('contact-form');
+  var botcheckEl = document.getElementById('contact-botcheck');
   var statusEl = document.getElementById('contact-status');
   var submitBtn = document.getElementById('contact-submit');
   var submitLabel = submitBtn.querySelector('[data-submit-label]');
@@ -157,16 +159,18 @@
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
+        access_key: WEB3FORMS_KEY,
+        from_name: 'Portafolio Web',
         name: values.name,
         email: values.email,
-        _subject: values.subject,
+        subject: values.subject,
         message: values.message,
-        _captcha: 'false'
+        botcheck: botcheckEl && botcheckEl.checked ? 'true' : ''
       })
     })
       .then(function (res) {
         return res.json().catch(function () { return {}; }).then(function (data) {
-          if (!res.ok || data.success === 'false' || data.success === false) {
+          if (!(res.ok && data && data.success === true)) {
             throw new Error((data && data.message) || 'Error ' + res.status);
           }
           return data;
@@ -176,9 +180,10 @@
         setStatus('success', 'Mensaje enviado correctamente. Te responderé pronto.');
         form.reset();
       })
-      .catch(function () {
+      .catch(function (err) {
+        console.error('Error al enviar formulario (Web3Forms):', err);
         if (window.location.protocol === 'file:') {
-          setStatus('error', 'No se pudo enviar: FormSubmit requiere http/https y no funciona abriendo el archivo local (file://). Publica el sitio en GitHub Pages o escríbeme a ' + EMAIL + '.');
+          setStatus('error', 'No se pudo enviar: el envío puede fallar abriendo el archivo local (file://). Publica el sitio en GitHub Pages o escríbeme a ' + EMAIL + '.');
         } else {
           setStatus('error', 'No se pudo enviar el mensaje. Inténtalo de nuevo en unos minutos o escríbeme directamente a ' + EMAIL + '.');
         }
