@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engel Emilio Coc Raxjal · Desarrollador Backend</title>
+  <meta name="description" content="Portafolio de Engel Emilio Coc Raxjal: desarrollo backend, cloud y datos.">
+  <meta name="theme-color" content="#090a0c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Sora', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          },
+          colors: {
+            void: '#090a0c',
+            charcoal: '#111111',
+            slate: { edge: '#4a4b50' },
+            iris: '#5683da',
+            ember: '#ff8964'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="bg-[#090a0c] text-white font-sans antialiased overflow-x-hidden">
+
+  <!-- Navbar -->
+  <header id="site-header" class="site-header sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="font-display text-[17px] font-semibold tracking-[-0.03em] text-white inline-flex items-center gap-1">
+        E. Coc<span class="inline-block h-2 w-2 rounded-full bg-[#5683da] shadow-[0_0_10px_rgba(86,131,218,0.9)] mt-1.5" aria-hidden="true"></span>
+      </a>
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-8">
+        <a href="#experiencia" class="nav-link">Experiencia</a>
+        <a href="#proyectos" class="nav-link">Proyectos</a>
+        <a href="#stack" class="nav-link">Stack</a>
+        <a href="#educacion" class="nav-link">Educación</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="#contacto" class="btn-primary btn-sm">Contactar</a>
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú" class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#4a4b50] bg-[#111111]/80 text-white">
+          <svg id="menu-icon-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg id="menu-icon-close" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-menu" aria-label="Navegación móvil" class="hidden md:hidden border-t border-white/10 bg-[#090a0c]/95">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-3 flex flex-col">
+        <a href="#experiencia" class="py-3 text-[15px] text-[#e5e5e7] hover:text-white">Experiencia</a>
+        <a href="#proyectos" class="py-3 text-[15px] text-[#e5e5e7] hover:text-white">Proyectos</a>
+        <a href="#stack" class="py-3 text-[15px] text-[#e5e5e7] hover:text-white">Stack</a>
+        <a href="#educacion" class="py-3 text-[15px] text-[#e5e5e7] hover:text-white">Educación</a>
+        <a href="#contacto" class="py-3 text-[15px] text-[#e5e5e7] hover:text-white">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="top" class="relative overflow-hidden bg-[#090a0c] -mt-16 pt-16">
+      <div class="hero-aurora" aria-hidden="true">
+        <div class="hero-aurora-beam"></div>
+        <div class="hero-aurora-core"></div>
+        <div class="hero-aurora-base"></div>
+      </div>
+      <div class="hero-text-shield max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-20 sm:pt-16 sm:pb-28 lg:pt-20 lg:pb-32">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 items-center">
+          <div class="lg:col-span-7 min-w-0">
+            <p class="avail-pill mb-7">
+              <span class="ember-dot" aria-hidden="true"></span>
+              <span>Disponible para oportunidades en Desarrollo Backend, Cloud &amp; Datos</span>
+            </p>
+            <h1 class="font-display text-4xl sm:text-6xl font-semibold tracking-[-0.04em] leading-[1.02] text-white">Engel Emilio Coc Raxjal</h1>
+            <p class="text-[15px] sm:text-lg text-[#d1d1d1] mt-5 tracking-[-0.01em]">Pensum Cerrado en Ingeniería en Ciencias y Sistemas · USAC</p>
+            <p class="text-sm sm:text-base leading-relaxed text-[#a9a9aa] mt-5 max-w-xl">
+              Desarrollador de software con sólida formación en desarrollo web, sistemas distribuidos y soluciones backend escalables. Experiencia práctica en arquitecturas cloud, microservicios y bases de datos relacionales y no relacionales, orientado a la resolución de problemas y el trabajo en equipo.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 mt-9">
+              <a href="#proyectos" class="btn-white">Ver Proyectos →</a>
+              <a href="https://github.com/EngCocs" target="_blank" rel="noopener noreferrer" class="btn-ghost" aria-label="GitHub de EngCocs">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="mailto:engel200221@gmail.com" class="btn-ghost" aria-label="Correo electrónico">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg>
+                <span class="break-all">engel200221@gmail.com</span>
+              </a>
+              <a href="tel:+50236054829" class="btn-ghost" aria-label="Teléfono">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2L19 14.5V18a2 2 0 0 1-2 2A14 14 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+                <span>(+502) 3605-4829</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="photo-frame w-full max-w-[220px] sm:max-w-[260px] lg:max-w-[300px] aspect-square overflow-hidden rounded-2xl">
+              <img src="./img/perfil.jpg" alt="Retrato de Engel Emilio Coc Raxjal" width="2048" height="2048" class="w-full h-full object-cover object-top block">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+
+      <!-- 01 Experiencia -->
+      <section id="experiencia" class="pt-8 pb-16 sm:pb-24">
+        <div class="reveal">
+          <span class="eyebrow eyebrow-iris">01 · Experiencia</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-white mt-5 mb-9">Experiencia laboral</h2>
+        </div>
+        <article class="surface-card card-glow-iris reveal p-6 sm:p-8">
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-3">
+            <span class="chip chip-iris chip-lg">Jun. 2026 – Nov. 2026</span>
+            <span class="text-[13px] text-[#95979e]">Prácticas Profesionales</span>
+          </div>
+          <h3 class="font-display text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-white mt-5">Desarrollador Backend (Prácticas Profesionales)</h3>
+          <p class="text-sm text-[#d1d1d1] mt-2 font-medium">SAE-SAP · Facultad de Ingeniería, Universidad de San Carlos de Guatemala</p>
+          <p class="text-sm sm:text-[15px] leading-relaxed text-[#a9a9aa] mt-5 max-w-3xl">
+            Desarrollo e implementación en producción del módulo de actualización de perfiles para el Portal de Extracurriculares. Implementación de validaciones en backend y frontend con JavaScript, flujos de seguridad mediante tokens de verificación y reversión de correo, manejo de sesiones, integración con servicios de correo institucionales, actualizaciones transaccionales en base de datos y control de versiones con Git.
+          </p>
+        </article>
+      </section>
+
+      <!-- 02 Proyectos -->
+      <section id="proyectos" class="pb-16 sm:pb-24">
+        <div class="reveal">
+          <span class="eyebrow eyebrow-ember">02 · Proyectos</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-white mt-5 mb-9">Proyectos destacados</h2>
+        </div>
+        <div class="space-y-6">
+
+          <article class="surface-card card-glow-iris reveal p-5 sm:p-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center">
+              <div class="lg:col-span-6 min-w-0">
+                <div class="flex items-center justify-between gap-4 text-xs mb-4">
+                  <span class="inline-flex items-center gap-2"><span class="font-display font-semibold text-[#ff8964]">01</span><span class="chip chip-ember">En equipo</span></span>
+                  <a href="https://github.com/EngCocs/streaming-microservices-platform" target="_blank" rel="noopener noreferrer" class="link-arrow text-[#a9a9aa] font-medium">Repositorio ↗</a>
+                </div>
+                <h3 class="font-display text-xl sm:text-2xl font-semibold tracking-[-0.02em] leading-snug"><a href="https://github.com/EngCocs/streaming-microservices-platform" target="_blank" rel="noopener noreferrer" class="text-white hover:text-[#5683da] transition-colors">Quetxal TV: Plataforma de Streaming con Microservicios</a></h3>
+                <p class="text-sm leading-relaxed text-[#a9a9aa] mt-3">Plataforma OTT con API Gateway y 5 microservicios independientes comunicados mediante gRPC y WebSockets, desplegada en Kubernetes (GKE) con Terraform, CI/CD en GitHub Actions y observabilidad con ELK Stack y Prometheus.</p>
+                <ul class="flex flex-wrap gap-2 mt-5" aria-label="Tecnologías">
+                  <li class="chip chip-iris">NestJS</li><li class="chip chip-iris">Python</li><li class="chip chip-iris">Go</li><li class="chip chip-iris">gRPC</li><li class="chip chip-iris">Kubernetes</li><li class="chip chip-iris">Terraform</li><li class="chip chip-iris">PostgreSQL</li><li class="chip chip-iris">Redis</li>
+                </ul>
+              </div>
+              <div class="lg:col-span-6 min-w-0">
+                <button type="button" data-lightbox-src="./img/arquitectura-streaming.png" data-lightbox-alt="Diagrama de arquitectura de microservicios de Quetxal TV en GKE" data-lightbox-caption="Diagrama de arquitectura · GKE y microservicios" data-lightbox-light="true" class="shot-trigger group block w-full text-left">
+                  <div class="bg-[#F3F4F6] p-2 sm:p-3">
+                    <img src="./img/arquitectura-streaming.png" alt="Diagrama de arquitectura de microservicios de Quetxal TV en GKE" loading="lazy" class="w-full h-48 sm:h-60 object-contain block">
+                  </div>
+                  <div class="border-t border-white/10 bg-[#0b0c0e] px-3 py-2 flex items-center justify-between gap-3 text-[11px]">
+                    <span class="text-[#95979e] truncate">Diagrama de arquitectura · GKE y microservicios</span>
+                    <span class="text-[#e5e5e7] group-hover:text-[#5683da] transition-colors shrink-0">Ampliar ↗</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="surface-card card-glow-ember card-glow-left reveal p-5 sm:p-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center">
+              <div class="lg:col-span-6 min-w-0 lg:order-2">
+                <div class="flex items-center justify-between gap-4 text-xs mb-4">
+                  <span class="inline-flex items-center gap-2"><span class="font-display font-semibold text-[#ff8964]">02</span><span class="chip chip-ember">En equipo</span></span>
+                  <a href="https://github.com/EngCocs/multicloud-aws-azure-apps" target="_blank" rel="noopener noreferrer" class="link-arrow text-[#a9a9aa] font-medium">Repositorio ↗</a>
+                </div>
+                <h3 class="font-display text-xl sm:text-2xl font-semibold tracking-[-0.02em] leading-snug"><a href="https://github.com/EngCocs/multicloud-aws-azure-apps" target="_blank" rel="noopener noreferrer" class="text-white hover:text-[#5683da] transition-colors">Suite de Aplicaciones Multi-Cloud (AWS y Microsoft Azure)</a></h3>
+                <p class="text-sm leading-relaxed text-[#a9a9aa] mt-3">Aplicaciones full-stack y APIs serverless con backends intercambiables en Python y Node.js desplegadas en paralelo sobre infraestructura de AWS (EC2, S3, RDS, Lambda, Cognito) y Microsoft Azure (VMs, Blob Storage, Azure Functions).</p>
+                <ul class="flex flex-wrap gap-2 mt-5" aria-label="Tecnologías">
+                  <li class="chip chip-iris">AWS</li><li class="chip chip-iris">Azure</li><li class="chip chip-iris">Python</li><li class="chip chip-iris">FastAPI</li><li class="chip chip-iris">Node.js</li><li class="chip chip-iris">Express</li><li class="chip chip-iris">React</li><li class="chip chip-iris">PostgreSQL</li><li class="chip chip-iris">Docker</li>
+                </ul>
+              </div>
+              <div class="lg:col-span-6 min-w-0 lg:order-1">
+                <button type="button" data-lightbox-src="./img/multicloud-apps.png" data-lightbox-alt="Interfaz web de Semi-Social desplegada en AWS" data-lightbox-caption="Captura de interfaz · Semi-Social en AWS" data-lightbox-light="false" class="shot-trigger group block w-full text-left">
+                  <div class="bg-[#0B0D11]">
+                    <img src="./img/multicloud-apps.png" alt="Interfaz web de Semi-Social desplegada en AWS" loading="lazy" class="w-full h-48 sm:h-60 object-cover object-top block">
+                  </div>
+                  <div class="border-t border-white/10 bg-[#0b0c0e] px-3 py-2 flex items-center justify-between gap-3 text-[11px]">
+                    <span class="text-[#95979e] truncate">Captura de interfaz · Semi-Social en AWS</span>
+                    <span class="text-[#e5e5e7] group-hover:text-[#5683da] transition-colors shrink-0">Ampliar ↗</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="surface-card card-glow-iris reveal p-5 sm:p-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center">
+              <div class="lg:col-span-6 min-w-0">
+                <div class="flex items-center justify-between gap-4 text-xs mb-4">
+                  <span class="inline-flex items-center gap-2"><span class="font-display font-semibold text-[#ff8964]">03</span><span class="chip chip-ember">Individual</span></span>
+                  <a href="https://github.com/EngCocs/applied-ai-automation-suite" target="_blank" rel="noopener noreferrer" class="link-arrow text-[#a9a9aa] font-medium">Repositorio ↗</a>
+                </div>
+                <h3 class="font-display text-xl sm:text-2xl font-semibold tracking-[-0.02em] leading-snug"><a href="https://github.com/EngCocs/applied-ai-automation-suite" target="_blank" rel="noopener noreferrer" class="text-white hover:text-[#5683da] transition-colors">Suite de Inteligencia Artificial Aplicada y Automatización</a></h3>
+                <p class="text-sm leading-relaxed text-[#a9a9aa] mt-3">Cinco soluciones full-stack de IA aplicada: procesamiento de facturas con OpenCV, EasyOCR y automatización RPA (Playwright), sistema experto de diagnóstico en SWI-Prolog, bot de Telegram y búsqueda en grafos (BFS/DFS).</p>
+                <ul class="flex flex-wrap gap-2 mt-5" aria-label="Tecnologías">
+                  <li class="chip chip-iris">Python</li><li class="chip chip-iris">FastAPI</li><li class="chip chip-iris">React</li><li class="chip chip-iris">OpenCV</li><li class="chip chip-iris">EasyOCR</li><li class="chip chip-iris">Playwright</li><li class="chip chip-iris">SWI-Prolog</li><li class="chip chip-iris">Docker</li>
+                </ul>
+              </div>
+              <div class="lg:col-span-6 min-w-0">
+                <button type="button" data-lightbox-src="./img/ia-automation.png" data-lightbox-alt="Visualizador RoboMaze Solver ejecutando algoritmos BFS y DFS" data-lightbox-caption="Captura de interfaz · RoboMaze Solver (BFS / DFS)" data-lightbox-light="false" class="shot-trigger group block w-full text-left">
+                  <div class="bg-[#0B0D11]">
+                    <img src="./img/ia-automation.png" alt="Visualizador RoboMaze Solver ejecutando algoritmos BFS y DFS" loading="lazy" class="w-full h-48 sm:h-60 object-contain block">
+                  </div>
+                  <div class="border-t border-white/10 bg-[#0b0c0e] px-3 py-2 flex items-center justify-between gap-3 text-[11px]">
+                    <span class="text-[#95979e] truncate">Captura de interfaz · RoboMaze Solver (BFS / DFS)</span>
+                    <span class="text-[#e5e5e7] group-hover:text-[#5683da] transition-colors shrink-0">Ampliar ↗</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 03 Stack -->
+      <section id="stack" class="pb-16 sm:pb-24">
+        <div class="reveal">
+          <span class="eyebrow eyebrow-iris">03 · Stack</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-white mt-5 mb-9">Habilidades técnicas</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="surface-card card-glow-iris reveal p-6">
+            <h3 class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#ff8964] mb-4">Lenguajes</h3>
+            <ul class="flex flex-wrap gap-2"><li class="chip chip-neutral chip-lg">Python</li><li class="chip chip-neutral chip-lg">Java</li><li class="chip chip-neutral chip-lg">JavaScript</li><li class="chip chip-neutral chip-lg">TypeScript</li><li class="chip chip-neutral chip-lg">C#</li><li class="chip chip-neutral chip-lg">Go (Golang)</li><li class="chip chip-neutral chip-lg">PHP</li></ul>
+          </div>
+          <div class="surface-card card-glow-ember reveal p-6">
+            <h3 class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#ff8964] mb-4">Backend y APIs</h3>
+            <ul class="flex flex-wrap gap-2"><li class="chip chip-neutral chip-lg">Node.js (Express, NestJS)</li><li class="chip chip-neutral chip-lg">Python (FastAPI, Flask)</li><li class="chip chip-neutral chip-lg">Go (Gin-Gonic, gRPC)</li><li class="chip chip-neutral chip-lg">C# (.NET)</li><li class="chip chip-neutral chip-lg">PHP (Symfony)</li></ul>
+          </div>
+          <div class="surface-card card-glow-iris reveal p-6">
+            <h3 class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#ff8964] mb-4">Frontend</h3>
+            <ul class="flex flex-wrap gap-2"><li class="chip chip-neutral chip-lg">React.js</li><li class="chip chip-neutral chip-lg">HTML5</li><li class="chip chip-neutral chip-lg">CSS3</li><li class="chip chip-neutral chip-lg">Vite</li><li class="chip chip-neutral chip-lg">Tailwind CSS</li><li class="chip chip-neutral chip-lg">Diseño Responsivo</li></ul>
+          </div>
+          <div class="surface-card card-glow-ember reveal p-6">
+            <h3 class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#ff8964] mb-4">Bases de Datos</h3>
+            <ul class="flex flex-wrap gap-2"><li class="chip chip-neutral chip-lg">PostgreSQL</li><li class="chip chip-neutral chip-lg">Microsoft SQL Server</li><li class="chip chip-neutral chip-lg">MySQL</li><li class="chip chip-neutral chip-lg">Oracle</li><li class="chip chip-neutral chip-lg">MongoDB</li><li class="chip chip-neutral chip-lg">Redis</li></ul>
+          </div>
+          <div class="surface-card card-glow-iris reveal p-6">
+            <h3 class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#ff8964] mb-4">Cloud y DevOps</h3>
+            <ul class="flex flex-wrap gap-2"><li class="chip chip-neutral chip-lg">Docker</li><li class="chip chip-neutral chip-lg">Docker Compose</li><li class="chip chip-neutral chip-lg">Kubernetes</li><li class="chip chip-neutral chip-lg">AWS</li><li class="chip chip-neutral chip-lg">Microsoft Azure</li><li class="chip chip-neutral chip-lg">Terraform</li><li class="chip chip-neutral chip-lg">Git</li><li class="chip chip-neutral chip-lg">Linux</li></ul>
+          </div>
+          <div class="surface-card card-glow-ember reveal p-6">
+            <h3 class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#ff8964] mb-4">Idiomas</h3>
+            <p class="text-sm leading-relaxed text-[#e5e5e7]">Español (Nativo), Inglés (Básico — lectura técnica y comunicación escrita)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 Educación -->
+      <section id="educacion" class="pb-16 sm:pb-24">
+        <div class="reveal">
+          <span class="eyebrow eyebrow-ember">04 · Educación</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-white mt-5 mb-9">Educación</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <article class="surface-card card-glow-iris reveal p-6 sm:p-8">
+            <span class="chip chip-iris chip-lg">2022 – Presente</span>
+            <h3 class="font-display text-lg sm:text-xl font-semibold tracking-[-0.02em] text-white mt-5">Ingeniería en Ciencias y Sistemas (Pensum Cerrado)</h3>
+            <p class="text-sm text-[#a9a9aa] mt-2">Universidad de San Carlos de Guatemala · Ciudad de Guatemala, Guatemala</p>
+          </article>
+          <article class="surface-card card-glow-ember reveal p-6 sm:p-8">
+            <span class="chip chip-ember chip-lg">2018 – 2020</span>
+            <h3 class="font-display text-lg sm:text-xl font-semibold tracking-[-0.02em] text-white mt-5">Perito en Electrónica y Dispositivos Digitales</h3>
+            <p class="text-sm text-[#a9a9aa] mt-2">Liceo en Ciencia y Tecnología del Occidente</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 05 Contacto -->
+      <section id="contacto" class="pb-16 sm:pb-24">
+        <div class="reveal">
+          <span class="eyebrow eyebrow-iris">05 · Contacto</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-white mt-5 mb-9">Contacto</h2>
+        </div>
+        <div class="surface-card card-glow-iris reveal p-6 sm:p-8 lg:p-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+            <div class="lg:col-span-5 min-w-0">
+              <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#ff8964]">Contacto directo</p>
+              <div class="mt-5 space-y-5">
+                <div class="contact-row">
+                  <span class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg></span>
+                  <div class="min-w-0">
+                    <p class="text-xs text-[#95979e]">Correo</p>
+                    <a href="mailto:engel200221@gmail.com" class="text-sm sm:text-[15px] text-white hover:text-[#5683da] transition-colors break-all">engel200221@gmail.com</a>
+                  </div>
+                </div>
+                <button type="button" data-copy-email class="btn-ghost !py-2 !px-4 text-[13px]">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                  <span data-copy-label>Copiar correo</span>
+                </button>
+                <div class="contact-row">
+                  <span class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></span>
+                  <div class="min-w-0">
+                    <p class="text-xs text-[#95979e]">GitHub</p>
+                    <a href="https://github.com/EngCocs" target="_blank" rel="noopener noreferrer" class="text-sm sm:text-[15px] text-white hover:text-[#5683da] transition-colors">github.com/EngCocs ↗</a>
+                  </div>
+                </div>
+                <div class="contact-row">
+                  <span class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2L19 14.5V18a2 2 0 0 1-2 2A14 14 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+                  <div class="min-w-0">
+                    <p class="text-xs text-[#95979e]">Teléfono</p>
+                    <a href="tel:+50236054829" class="text-sm sm:text-[15px] text-white hover:text-[#5683da] transition-colors">(+502) 3605-4829</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <form id="contact-form" class="lg:col-span-7 min-w-0 space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contact-name" class="block text-xs font-medium text-[#d1d1d1] mb-1.5">Nombre</label>
+                  <input type="text" id="contact-name" name="name" required autocomplete="name" placeholder="Tu nombre" class="form-input">
+                </div>
+                <div>
+                  <label for="contact-email" class="block text-xs font-medium text-[#d1d1d1] mb-1.5">Tu correo</label>
+                  <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com" class="form-input">
+                </div>
+              </div>
+              <div>
+                <label for="contact-subject" class="block text-xs font-medium text-[#d1d1d1] mb-1.5">Asunto</label>
+                <input type="text" id="contact-subject" name="subject" required placeholder="Oportunidad o consulta" class="form-input">
+              </div>
+              <div>
+                <label for="contact-message" class="block text-xs font-medium text-[#d1d1d1] mb-1.5">Mensaje</label>
+                <textarea id="contact-message" name="message" rows="5" required placeholder="Escribe tu mensaje..." class="form-input resize-y"></textarea>
+              </div>
+              <div class="flex flex-col gap-3 pt-1">
+                <div><button type="submit" id="contact-submit" class="btn-primary w-full sm:w-auto"><span data-submit-label>Enviar mensaje →</span></button></div>
+                <p id="contact-status" class="form-status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <p class="text-[13px] text-[#95979e]">Engel Emilio Coc Raxjal · Guatemala</p>
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-[#d1d1d1]">
+        <a href="https://github.com/EngCocs" target="_blank" rel="noopener noreferrer" class="link-arrow">GitHub ↗</a>
+        <a href="mailto:engel200221@gmail.com" class="link-arrow">Correo ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de imagen -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-caption" class="fixed inset-0 z-50 items-center justify-center bg-[#090a0c]/90 backdrop-blur-sm p-4 sm:p-8">
+    <div class="w-full max-w-5xl max-h-[90vh] flex flex-col border border-white/10 rounded-xl bg-[#111111] overflow-hidden shadow-[0_6px_25px_rgba(0,0,0,0.5)]">
+      <div class="flex items-center justify-between gap-4 border-b border-white/10 px-4 py-3">
+        <p id="lightbox-caption" class="text-xs text-[#a9a9aa] truncate"></p>
+        <button id="lightbox-close" type="button" class="text-xs font-medium text-[#e5e5e7] border border-[#4a4b50] rounded-full px-3.5 py-1.5 hover:border-[#5683da] hover:text-white transition-colors shrink-0">Cerrar [Esc]</button>
+      </div>
+      <div id="lightbox-stage" class="is-dark p-3 sm:p-4 overflow-auto flex items-center justify-center">
+        <img id="lightbox-img" alt="" class="max-w-full max-h-[76vh] w-auto h-auto object-contain block">
+      </div>
+    </div>
+  </div>
+
+  <script src="./main.js" defer></script>
+</body>
+</html>
